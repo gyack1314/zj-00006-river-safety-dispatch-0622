@@ -1,0 +1,17 @@
+{
+  "project": "zj-00006-river-safety-dispatch",
+  "theme": "为塞纳河、美因河等赛段调度安全艇、医疗点和天气预案。",
+  "starter": true,
+  "records": [
+    {
+      "id": "sample-001",
+      "name": "示例记录一",
+      "status": "pending"
+    },
+    {
+      "id": "sample-002",
+      "name": "示例记录二",
+      "status": "review"
+    }
+  ]
+}
